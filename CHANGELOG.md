@@ -16,6 +16,7 @@
 - Easy-to-use application.
 - fix: fixed an issue where folder settings were reset upon restarting the app.
 
+
 ## 1.0.2 - 2026-12-22
 ### ru
 - 
@@ -39,10 +40,20 @@
 - fix: Updated the build configuration to properly package internal dependencies.
 - Moved automated builds and release publishing to GitHub Actions (`release` mode, no local Python required for users).
 
+
 ## 1.0.4 - 2026-12-22
 ### ru
 - Техническое обновление, не влияющее на стабильность работы программы.
 ### be
 - Тэхнічнае абнаўленне, якое не ўплывае на стабільнасць працы праграмы.
 ### en
-- Technical update that does not affect the stability of the application.
+- Technical update that does not affect the stability of the application.э
+
+
+## 1.0.5 - 2026-12-22
+### ru
+- Техническое обновление для проверки стабильности работы системы обновлений.
+### be
+- Тэхнічнае абнаўленне для праверкі стабільнасці працы сістэмы абнаўленняў.
+### en
+- Technical update to verify the stability of the update system.

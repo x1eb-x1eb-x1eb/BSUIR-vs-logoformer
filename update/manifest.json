@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.5",
   "min_version": "0.0.0",
   "strategy": "release",
   "exe": {
-    "url": "https://github.com/x1eb-x1eb-x1eb/BSUIR-vs-logoformer/releases/download/v1.0.4/MolTV.exe",
-    "sha256": "7cd69570028b4ac300c1792aeee8d359607dc7536a61f9911c8ffe3b79d6de41"
+    "url": "https://github.com/x1eb-x1eb-x1eb/BSUIR-vs-logoformer/releases/download/v1.0.5/MolTV.exe",
+    "sha256": "f8ba10effe68ac5ce22674a50d328311c27c65d6372e816406755aa7b385dfed"
   }
 }
