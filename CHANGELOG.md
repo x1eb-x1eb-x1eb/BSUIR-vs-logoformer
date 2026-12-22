@@ -57,3 +57,18 @@
 - Тэхнічнае абнаўленне для праверкі стабільнасці працы сістэмы абнаўленняў.
 ### en
 - Technical update to verify the stability of the update system.
+
+
+## 1.0.6 - 2026-12-22
+### ru
+- feat: Добавлен экран запроса доступа в сеть при запуске программы для проверки обновлений и ключей.
+- feat: Добавлена автоматическая отправка запроса в систему (UAC) на создание правила в Брандмауэре Windows с выводом подтверждения на экран.
+- feat: Добавлена возможность отключить автоматическую проверку обновлений прямо в окне запроса (выбор сохраняется в настройках).
+### be
+- feat: Дададзены экран запыту доступу ў сетку пры запуску праграмы для праверкі абнаўленняў і ключоў.
+- feat: Дададзена аўтаматычная адпраўка запыту ў сістэму (UAC) на стварэнне правіла ў Брандмаўэры Windows з вывадам пацвярджэння на экран.
+- feat: Дададзена магчымасць адключыць аўтаматычную праверку абнаўленняў прама ў акне запыту (выбар захоўваецца ў наладах).
+### en
+- feat: Added a network access prompt on startup for checking updates and license keys.
+- feat: Added automatic system request (UAC) to create a Windows Firewall rule with on-screen confirmation.
+- feat: Added an option to disable automatic update checks directly from the prompt (preference is saved in settings).
